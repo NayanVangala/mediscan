@@ -1,0 +1,4 @@
+mediscan
+*.o
+*.dSYM/
+.DS_Store
